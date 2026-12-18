@@ -1,0 +1,20 @@
+MEU TREINO - como publicar (grátis)
+
+Opção 1 - Netlify Drop (mais fácil, sem conta técnica)
+1. Abra https://app.netlify.com/drop
+2. Arraste a PASTA descompactada "meu-treino" para a página.
+3. Você recebe um endereço https://... Abra-o no celular.
+
+Opção 2 - GitHub Pages
+1. Crie um repositório no GitHub e envie estes arquivos na raiz.
+2. Em Settings > Pages, escolha a branch principal.
+
+Instalar no celular (abra o endereço https):
+- Android (Chrome): menu ⋮ > Instalar app.
+- iPhone (Safari): Compartilhar > Adicionar à Tela de Início.
+
+Importante:
+- Precisa ser HTTPS para o modo offline funcionar.
+- Abra o app uma vez com internet; depois funciona offline.
+- Os dados ficam só no aparelho: faça backup na aba Backup.
+- Para atualizar o app, troque index.html e mude o número em sw.js (const V='meu-treino-v2').
